@@ -1,6 +1,11 @@
--- Review and apply as a migration only to a dedicated approved pilot project.
--- Do not run against a working XPlayer database without a separate review.
+-- Dedicated +ONE tables; reviewed for an approved, retired AIMedX Hybrid database.
 begin;
+-- Preserve retired game rows and table definitions; lock browser clients out.
+revoke all on public.hybrid_sessions,public.hybrid_participants,public.hybrid_responses from public,anon,authenticated;
+create policy archived_no_client_access on public.hybrid_sessions as restrictive for all to anon,authenticated using (false) with check (false);
+create policy archived_no_client_access on public.hybrid_participants as restrictive for all to anon,authenticated using (false) with check (false);
+create policy archived_no_client_access on public.hybrid_responses as restrictive for all to anon,authenticated using (false) with check (false);
+
 create table public.pilot_members (
  user_id uuid primary key references auth.users(id) on delete cascade,
  role text not null check (role in ('tester','admin'))
@@ -24,7 +29,7 @@ create table public.pilot_events (
 alter table public.pilot_members enable row level security;
 alter table public.pilot_feedback enable row level security;
 alter table public.pilot_events enable row level security;
-revoke all on public.pilot_members,public.pilot_feedback,public.pilot_events from anon,authenticated;
+revoke all on public.pilot_members,public.pilot_feedback,public.pilot_events from public,anon,authenticated;
 grant select on public.pilot_members to authenticated;
 grant select,insert,update on public.pilot_feedback to authenticated;
 grant select,insert on public.pilot_events to authenticated;
