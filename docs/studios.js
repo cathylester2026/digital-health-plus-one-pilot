@@ -2,7 +2,7 @@
 const studioMeta=[
 {id:'or',title:'Digital OR by Design',image:'H02',desc:'How could procedural care, expertise and the environment evolve together?',count:10},
 {id:'care',title:'Care Orchestration by Design',image:'command-center',desc:'How could people, resources and decisions work as one care ecosystem?',count:6},
-{id:'patient',title:'Intelligent Patient Environments by Design',image:'H07',desc:'How could environments support people, care teams and changing models of care?',count:6}
+{id:'patient',title:'Intelligent Patient Environments by Design',image:'patient-stage-1',desc:'How could environments support people, care teams and changing models of care?',count:6}
 ];
 // title, image, definition, today, +5, +10, workflow, measure, protect, question, client roles, internal roles
 const careScenarios=[
@@ -51,3 +51,63 @@ const translationStudio=[
 [['or',0],['or',1],['or',5]]
 ];
 const translatorStudio=['care','patient','care','patient','care','or'];
+
+// Visual contexts are conversation cues, not claims that a technology is available at a particular horizon.
+const horizonImages={
+or:[
+['H10','H01','H04'],
+['robotics-today','robotics-five','robotics-ten'],
+['visual-imaging','H03','H02'],
+['H10','H04','operations-2'],
+['H05','H04','operations-2'],
+['H10','H06','connected-2'],
+['H10','H03','H06'],
+['H10','H02','connected-2'],
+['infrastructure-today','infrastructure-five','infrastructure-ten'],
+['visual-readiness','H07','connected-1']
+],
+care:[
+['care-stage-0','care-stage-1','care-stage-2'],
+['visual-arrival','legible-wayfinding','connected-1'],
+['visual-readiness','connected-2','H06'],
+['H05','supervised-mobility','operations-2'],
+['care-stage-0','work-0','care-stage-2'],
+['care-stage-0','command-center','care-stage-2']
+],
+patient:[
+['patient-stage-0','patient-stage-1','patient-stage-2'],
+['patient-stage-0','patient-stage-1','patient-stage-2'],
+['patient-stage-0','patient-stage-1','connected-2'],
+['patient-stage-0','H09','patient-stage-2'],
+['patient-stage-0','H06','patient-stage-2'],
+['visual-readiness','visual-transition','connected-2']
+]
+};
+const visualDescriptions={
+'care-stage-0':'Staff working at separate hospital operations desks.',
+'care-stage-1':'Interdisciplinary team coordinating care around a shared display.',
+'care-stage-2':'Distributed team station with local and remote coordination.',
+'patient-stage-0':'Patient and nurse in a conventional inpatient room.',
+'patient-stage-1':'Patient room with discreet sensing, integrated controls and remote clinician.',
+'patient-stage-2':'Adaptable, human-centred patient environment with bedside conversation and family space.',
+'H01':'Procedural room with adjacent control and monitoring station.',
+'H02':'Hybrid operating room with surgical imaging and robotic equipment.',
+'H03':'Clinical team collaborating around spatial anatomy imagery.',
+'H04':'Procedural team with shared operational displays.',
+'H05':'Supplies, manual cart and automated material transport.',
+'H06':'Remote specialist participating in a clinical team discussion.',
+'H07':'Patient, bedside nurse and connected clinical interface.',
+'H09':'Accessible building service and equipment infrastructure.',
+'H10':'Operating team working around patient and monitoring systems.',
+'visual-readiness':'Patient and family discussing the care plan with a clinician.',
+'visual-imaging':'Patient receiving diagnostic imaging.',
+'visual-arrival':'Patient entering a care setting with staff support.',
+'visual-transition':'Patient and family leaving a care setting.',
+'legible-wayfinding':'Accessible hospital arrival and wayfinding.',
+'operations-2':'Illustrated campus-wide network of operations and care services.',
+'connected-1':'Illustrated connected clinical service network.',
+'connected-2':'Consult room with integrated remote specialist.',
+'work-0':'Shared collaborative and private team workspaces.',
+'command-center':'Hospital command center with shared information displays.',
+'supervised-mobility':'Concept for staff-supervised assisted patient movement.'
+};

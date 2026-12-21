@@ -70,3 +70,24 @@
 .matrix th small{display:block;font-weight:400;color:var(--muted);margin-top:4px}
 .matrix td a{font-weight:700;color:var(--green)}
 @media(max-width:760px){.studio-grid,.studio-hero,.studio-horizons{grid-template-columns:1fr}.studio-card img{height:170px}.studio-card>div,.studio-hero>div{padding:16px}.studio-hero>img,.studio-hero figure img{max-height:220px}.studio-horizons img{height:180px}.matrix table,.matrix tbody,.matrix tr,.matrix th,.matrix td{display:block;width:100%}.matrix thead{display:none}.matrix tbody th{background:var(--pale)}.matrix td:before{content:attr(data-label);display:block;font-size:12px;color:var(--muted);margin-bottom:4px}}
+
+/* v0.16: large visual horizon comparison, expand any concept, scan the workflow. */
+.horizon-caption{margin-top:-4px}
+.studio-horizons .horizon-image{width:100%;position:relative;display:block;padding:0;border:0;border-radius:0;background:#173e32;color:white;text-align:left;overflow:hidden}
+.studio-horizons .horizon-image img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .2s}
+.studio-horizons .horizon-image:hover img{transform:scale(1.035)}
+.horizon-label{position:absolute;left:12px;top:12px;background:#113e33;color:white;padding:7px 12px;border-radius:6px;font-size:18px;font-weight:800;box-shadow:0 2px 6px #0004}
+.enlarge-mark{position:absolute;right:10px;bottom:10px;padding:3px 9px;border-radius:7px;background:#fff;color:#123e33;font-size:20px;line-height:1.25;font-weight:700}
+.studio-horizons article>div{padding:13px 15px 16px;min-height:84px}
+.studio-horizons article p{margin:0;font-size:15px}
+.enlarged-horizon{margin:0}
+.enlarged-horizon img{width:100%;max-height:66vh;object-fit:contain;display:block;background:#eff4f0;border-radius:10px}
+.enlarged-horizon figcaption{margin-top:12px}
+.workflow-steps{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.workflow-steps span{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:13px;font-weight:600}
+.workflow-steps span:not(:last-child):after{content:'→';color:var(--green);font-weight:800}
+.matrix-link{display:flex;align-items:center;gap:10px;text-decoration:none}
+.matrix-link img{width:82px;height:58px;object-fit:cover;border-radius:6px;flex:none}
+.matrix-link span{min-width:0}
+@media(max-width:760px){.studio-horizons .horizon-image img{aspect-ratio:16/10}.studio-horizons article>div{min-height:0}.matrix-link img{width:92px;height:64px}}
+@media(prefers-reduced-motion:reduce){.studio-horizons .horizon-image img{transition:none}}
