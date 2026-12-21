@@ -184,3 +184,4 @@
 @media(max-width:760px){.design-story.brief-flow{grid-template-columns:1fr;gap:10px}.design-story-photo{aspect-ratio:16/8}.story-copy{padding:14px}.story-workflow{gap:12px}.story-workflow li:not(:last-child):after{bottom:-15px}.related-visuals{grid-template-columns:1fr}}
 .story-protect{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
 .story-protect li{padding:7px 10px;background:var(--pale);border:1px solid var(--line);border-radius:6px;font-size:14px;line-height:1.3}
+.ambient-horizon-title{font-size:17px;margin:0 0 8px;line-height:1.25}
