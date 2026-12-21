@@ -185,3 +185,17 @@
 .story-protect{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
 .story-protect li{padding:7px 10px;background:var(--pale);border:1px solid var(--line);border-radius:6px;font-size:14px;line-height:1.3}
 .ambient-horizon-title{font-size:17px;margin:0 0 8px;line-height:1.25}
+
+/* v0.21: spatial transitions and a compact design decision across all studios */
+.spatial-horizon-title{font-size:17px;margin:0 0 9px;line-height:1.25;color:var(--ink)}
+.studio-horizons article p{font-size:15px;line-height:1.45}
+.studio-horizons .horizon-image img{aspect-ratio:16/10;object-fit:cover}
+.spatial-decision{margin:16px 0 26px;padding:17px 20px;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:10px;background:white}
+.spatial-decision h3{font-size:18px;margin:0 0 7px}
+.spatial-decision p{margin:0}
+.spatial-decision details{margin-top:12px;padding-top:11px;border-top:1px solid var(--line)}
+.spatial-decision summary{font-weight:650;color:var(--green);cursor:pointer}
+.spatial-decision details p{margin:10px 0 0}
+@media(max-width:760px){.spatial-decision{padding:15px;margin:14px 0 24px}.spatial-horizon-title{font-size:17px}}
+/* A wide architectural view must not lose the adjacent zone at the edge of the frame. */
+.studio-horizons .horizon-image img[src*="-ten.webp"]{object-fit:contain;background:#eaf1ec}
