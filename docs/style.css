@@ -129,3 +129,30 @@
 .readiness-grid h3{margin:10px 0 0;font-size:16px}
 @media(max-width:900px){.design-impact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.evidence-grid,.maturity-meaning,.readiness-grid{grid-template-columns:1fr}.design-impact-grid{gap:8px}.design-impact>img{height:105px}.design-impact>div{padding:10px}.design-impact h3{font-size:16px}.maturity-path{grid-template-columns:1fr;gap:5px}.maturity-path button{flex-direction:row;align-items:center;gap:12px;padding:10px}.maturity-path button span{white-space:nowrap}.evidence-case>img{height:160px}}
+
+/* Ambient intelligence: visual outcome families, not a technology catalogue. */
+.ambient-explore{margin:28px 0}
+.ambient-family-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}
+.ambient-family{display:flex;flex-direction:column;text-align:left;color:var(--ink);background:white;border:1px solid var(--line);padding:0;overflow:hidden;border-radius:12px;min-width:0}
+.ambient-family img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ambient-family>span{padding:13px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ambient-family strong{font-size:17px;line-height:1.2}
+.ambient-family small{font-size:13px;font-weight:400;color:var(--muted);line-height:1.4}
+.ambient-family b{font-size:13px;color:var(--green);margin-top:auto}
+.ambient-family[aria-pressed="true"]{border:2px solid var(--green);background:#eef6f2;box-shadow:0 0 0 2px #e2f0e8}
+.ambient-detail{background:white;border:1px solid var(--line);border-top:4px solid var(--green);padding:18px;border-radius:12px}
+.ambient-detail-heading h3{margin:0 0 6px}.ambient-detail-heading p{margin:0 0 13px}
+.ambient-examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ambient-example{padding:12px;background:var(--pale);border-radius:9px;min-width:0}
+.ambient-example h4,.ambient-detail h4{margin:8px 0 6px;font-size:16px}
+.ambient-example p,.ambient-planning p{font-size:14px;margin:0 0 8px}
+.ambient-example a{font-size:12px;color:var(--green);font-weight:700;overflow-wrap:anywhere}
+.ambient-planning{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:13px 0}
+.ambient-planning>div{border-left:3px solid #95b9aa;padding:0 12px}
+.ambient-validation{padding:10px 0}
+.ambient-validation summary{font-weight:700;color:var(--green);cursor:pointer}
+.ambient-validation p{margin:8px 0}
+.ambient-detail .note h3{margin:5px 0 8px}
+.ambient-detail .note p{margin:0}
+@media(max-width:860px){.ambient-family-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.ambient-examples,.ambient-planning{grid-template-columns:1fr}.ambient-detail{padding:14px}.ambient-family>span{padding:10px}.ambient-family strong{font-size:15px}.ambient-family img{aspect-ratio:16/10}.ambient-planning p{margin-bottom:0}}
